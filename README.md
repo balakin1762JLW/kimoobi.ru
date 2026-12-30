@@ -1,0 +1,2 @@
+# kimoobi.ru
+info
